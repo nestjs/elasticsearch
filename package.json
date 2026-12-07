@@ -45,7 +45,7 @@
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-angular": "21.3.0",
-    "@elastic/elasticsearch": "9.5.1",
+    "@elastic/elasticsearch": "9.6.0",
     "@nestjs/common": "12.6.3",
     "@types/node": "26.6.11",
     "husky": "9.1.7",
