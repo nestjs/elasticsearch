@@ -47,7 +47,7 @@
     "@commitlint/config-angular": "21.3.0",
     "@elastic/elasticsearch": "9.6.0",
     "@nestjs/common": "12.6.3",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "husky": "9.1.7",
     "lint-staged": "17.7.0",
     "oxlint": "1.97.0",
