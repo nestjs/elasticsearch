@@ -52,7 +52,7 @@
     "lint-staged": "17.7.0",
     "oxlint": "1.98.0",
     "prettier": "3.10.3",
-    "release-it": "21.2.0",
+    "release-it": "21.3.0",
     "rimraf": "6.1.5",
     "rxjs": "7.8.2",
     "typescript": "7.0.2",
