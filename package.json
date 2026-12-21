@@ -49,7 +49,7 @@
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-angular": "21.3.0",
     "@elastic/elasticsearch": "9.6.1",
-    "@nestjs/common": "12.7.3",
+    "@nestjs/common": "12.7.4",
     "@types/node": "26.6.12",
     "husky": "9.1.7",
     "lint-staged": "17.7.1",
